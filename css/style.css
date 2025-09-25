@@ -1,0 +1,31 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+}
+
+.grid img{ 
+    width: 90%;
+    height: 90%;
+    padding: 5px;
+}
+
+.item1{
+    grid-area: 1 / 1 / 1 / 1;
+    padding: 10px;
+    border: 5px solid green;
+}
+
+.item2{grid-area: 1 / 2 / 1 / 2;}
+.item3{grid-area: 1 / 3 / 1 / 3;}
+.item4{grid-area: 2 / 1 / 2 / 1;}
+.item5{grid-area: 2 / 2 / 2 / 2;}
+.item6{grid-area: 2 / 3 / 2 / 3;}
+
+
+.item7{
+    grid-column: 1/-1;
+}
+
+.grid :nth-child(even) {
+    border: 5px dashed orange;
+}
