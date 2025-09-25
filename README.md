@@ -1,1 +1,1 @@
-# TeamTemplate
+# Responsive Grid
